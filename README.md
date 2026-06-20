@@ -1,71 +1,121 @@
-# InternSpark Task 3 - React Authentication Frontend
+# ⚛️ InternSpark Task 2 - React Product Management Application
 
 ## 📌 Project Overview
 
-This React application provides a complete authentication system integrated with the backend REST API. Users can register, login, and access protected pages based on their roles.
+This project was developed as part of the **InternSpark Internship - Task 2**.
+
+It is a React-based Single Page Application (SPA) for managing products. The application provides a clean and responsive user interface to perform product management operations by interacting with a REST API.
+
+> **Note:** This project was later enhanced with JWT Authentication and Role-Based Access Control as part of **InternSpark Task 3**.
 
 ---
 
-## 🚀 Features
+# ✨ Features
 
-- User Signup
-- User Login
-- JWT Authentication
-- Protected Dashboard
-- Password Visibility Toggle
-- Password Validation
-- Customer & Manager Roles
-- Role-Based Product Access
-- Responsive UI
+## Product Management
 
----
+* View Products
+* Add Products
+* Edit Products
+* Delete Products
+* Responsive User Interface
+* React Router Navigation
 
-## 👥 User Roles
+## Authentication (Task 3 Enhancement)
 
-### Customer
-
-- View Products
-- Cannot Add Products
-- Cannot Edit Products
-- Cannot Delete Products
-
-### Manager
-
-- View Products
-- Add Products
-- Edit Products
-- Delete Products
+* User Signup
+* User Login
+* Dashboard
+* JWT Authentication
+* Protected Routes
+* Role-Based Access Control (Customer & Manager)
 
 ---
 
-## 🛠 Technologies Used
+# 💻 Technologies Used
 
-- React.js
-- React Router DOM
-- Axios
-- CSS3
-- React Icons
+### Frontend
 
----
+* React.js
+* Vite
+* React Router DOM
+* Axios
+* CSS3
 
-## 🔐 Authentication Flow
+### Backend API
 
-1. User registers.
-2. Password is securely hashed.
-3. User logs in.
-4. Backend returns JWT token.
-5. Token stored in Local Storage.
-6. Protected pages verify authentication.
-7. Role determines available actions.
+* Node.js
+* Express.js
+* MongoDB Atlas
 
 ---
 
-## ▶️ Run Project
+# 📂 Project Structure
+
+```
+internspark-task2-react
+│
+├── public
+├── src
+│   ├── components
+│   ├── pages
+│   ├── services
+│   ├── App.jsx
+│   └── main.jsx
+│
+├── package.json
+├── vite.config.js
+└── README.md
+```
+
+---
+
+# ⚙️ Installation
 
 ```bash
 npm install
 npm run dev
 ```
+
+Runs on:
+
+```
+http://localhost:5173
+```
+
+---
+
+# 🚀 Main Features
+
+### React Features
+
+* Component-Based Architecture
+* React Router Navigation
+* Axios API Integration
+* Responsive Design
+
+### Product Operations
+
+* Display Products
+* Create Product
+* Update Product
+* Delete Product
+
+### Authentication
+
+* Secure Login
+* Secure Signup
+* JWT Token Storage
+* Protected Dashboard
+* Manager & Customer Roles
+
+---
+
+# 📄 Internship
+
+**InternSpark Internship**
+
+Task 2 – React Product Management Application
 
 ---
 
@@ -73,4 +123,10 @@ npm run dev
 
 **Gunapalli Chandra Sai Sri**
 
-InternSpark Internship Task
+B.Tech – Information Technology
+
+MERN Stack Developer
+
+---
+
+⭐ Thank you for visiting this repository!
