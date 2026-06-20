@@ -1,86 +1,76 @@
-# InternSpark Task 2 - Frontend SPA with React
+# InternSpark Task 3 - React Authentication Frontend
 
-This project is a React Single Page Application (SPA) developed as part of the InternSpark internship tasks. The application consumes the REST API built in Task 1 and provides a user interface to perform CRUD operations on products.
+## 📌 Project Overview
 
-## Features
+This React application provides a complete authentication system integrated with the backend REST API. Users can register, login, and access protected pages based on their roles.
 
-* View all products
-* Add a new product
-* Edit existing products
-* Delete products
-* React Router navigation
-* Loading and error handling
-* Axios integration with backend API
-* Responsive and clean user interface
+---
 
-## Technologies Used
+## 🚀 Features
 
-* React
-* Vite
-* React Router DOM
-* Axios
-* CSS
+- User Signup
+- User Login
+- JWT Authentication
+- Protected Dashboard
+- Password Visibility Toggle
+- Password Validation
+- Customer & Manager Roles
+- Role-Based Product Access
+- Responsive UI
 
-## Project Structure
+---
 
-```text
-src
-├── components
-│   └── Navbar.jsx
-├── pages
-│   ├── Home.jsx
-│   ├── Products.jsx
-│   ├── AddProduct.jsx
-│   └── EditProduct.jsx
-├── services
-│   └── api.js
-├── App.jsx
-├── main.jsx
-└── index.css
-```
+## 👥 User Roles
 
-## Installation and Setup
+### Customer
 
-1. Clone the repository:
+- View Products
+- Cannot Add Products
+- Cannot Edit Products
+- Cannot Delete Products
 
-```bash
-git clone https://github.com/saisri202/internspark-task2-react.git
-```
+### Manager
 
-2. Navigate to the project folder:
+- View Products
+- Add Products
+- Edit Products
+- Delete Products
 
-```bash
-cd internspark-task2-react
-```
+---
 
-3. Install dependencies:
+## 🛠 Technologies Used
+
+- React.js
+- React Router DOM
+- Axios
+- CSS3
+- React Icons
+
+---
+
+## 🔐 Authentication Flow
+
+1. User registers.
+2. Password is securely hashed.
+3. User logs in.
+4. Backend returns JWT token.
+5. Token stored in Local Storage.
+6. Protected pages verify authentication.
+7. Role determines available actions.
+
+---
+
+## ▶️ Run Project
 
 ```bash
 npm install
-```
-
-4. Start the development server:
-
-```bash
 npm run dev
 ```
 
-5. Open the application in your browser:
+---
 
-```text
-http://localhost:5173
-```
+## 👩‍💻 Developed By
 
-## Backend Configuration
+**Gunapalli Chandra Sai Sri**
 
-Update the API base URL in `src/services/api.js`:
-
-```javascript
-baseURL: "http://localhost:5000/api"
-```
-
-Ensure that the Task 1 backend server is running.
-
-## Author
-
-Gunapalli Chandra Sai Sri
+InternSpark Internship Task
